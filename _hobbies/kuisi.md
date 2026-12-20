@@ -28,6 +28,17 @@ In cumbia and other Afro-Indigenous rhythms, the kuisi carries the soul of a peo
   </figure>
 </div>
 
+<div style="text-align: center;">
+  <figure style="display: inline-block; border: 2px solid #ccc; padding: 10px; border-radius: 10px;">
+    <div style="width: 340px; max-width: 100%;">
+      <iframe width="340" height="191" src="https://www.youtube.com/embed/W1-4L8jTyrw" title="Sebastián Valencia tocando con el Caimán en Colonia Alemania" style="display: block; border: 0; border-radius: 6px; max-width: 100%;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <figcaption style="margin-top: 8px; font-style: italic; color: #555;">
+      Credit: Sebastian Valencia Sayin
+    </figcaption>
+  </figure>
+</div>
+
 # Projects
 
 <a href="https://www.instagram.com/elcaimanmusic/" target="_blank" style="display:inline-block;padding:10px 15px;background:#E4405F;color:white;text-decoration:none;border-radius:5px;">@elcaimanmusic</a>
